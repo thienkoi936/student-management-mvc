@@ -1,7 +1,12 @@
 <div class="col-md-3">
     <div class="list-group mb-4">
-        <a href="index.php?action=students" class="list-group-item list-group-item-action fw-bold active">
+        <a href="index.php?action=students" 
+           class="list-group-item list-group-item-action fw-bold <?= (!isset($_GET['action']) || strpos($_GET['action'], 'student') === 0) ? 'active' : '' ?>">
             Tất cả Sinh viên
+        </a>
+        <a href="index.php?action=classes" 
+           class="list-group-item list-group-item-action fw-bold <?= (isset($_GET['action']) && strpos($_GET['action'], 'class') === 0) ? 'active' : '' ?>">
+            Quản lý Lớp học
         </a>
     </div>
     <div class="card">
